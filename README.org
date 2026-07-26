@@ -1,0 +1,18 @@
+#+title: Some Scripts to Make Building Emacs Easier
+
+*WARNING: compiling your own Emacs may violate your organization's software installation and open source policies. Use at your own risk*
+
+Most guides for compiling the latest Emacs from source assume you are running on a device you have full control over and can run something like =apt build-dep= (or RHEL equivalent). You don't always have that luxury and need to resort to compiling several dependencies and Emacs in your home directory.
+
+Sometimes you go to the lab and need to edit a program or read a log on the box that controls a piece of equipment. These are often old CentOS boxes that have the cutting edge Emacs 23 or older on them.
+
+This repo will contain scripts to aid me through the process so I don't have to remember how to get ncurses to link correctly in a years time when I graduate and get a full time job in hardware instead of an internship.
+
+I created the repo and this README, hopefully I write the scripts.
+
+Goals:
+
+- Run on a CentOS 7 VM
+- Scripts will prefer to download from GitHub mirrors
+- Will compile dependencies I have encountered in the past
+- Possibly but might be overkill for the use case, install a modern GCC tool chain so native compilation can be used
